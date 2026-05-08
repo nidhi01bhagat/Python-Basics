@@ -1,2 +1,2 @@
 # Python-Basics
-Basics of Python
+Understanding Basics of Python
